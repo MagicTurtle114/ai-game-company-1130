@@ -56,6 +56,11 @@
     max-width:26em;
   }
   .rule{width:clamp(48px,8vw,110px);height:3px;background:var(--gold);margin:clamp(16px,2.6vw,30px) 0}
+  .lead.one{
+    max-width:none;white-space:nowrap;overflow:hidden;
+    font-size:clamp(14px,1.9vw,26px);
+  }
+  @media (max-width:900px){ .lead.one{white-space:normal;font-size:clamp(15px,3.6vw,22px)} }
   .who{margin-top:clamp(20px,3vw,36px);font-size:clamp(14px,1.6vw,22px);color:var(--muted);letter-spacing:.12em}
   ul{list-style:none;display:flex;flex-direction:column;gap:clamp(12px,2vw,26px)}
   li{
@@ -124,7 +129,7 @@
   <div class="count">1 / 7</div>
   <h1>成真<span class="gold">工坊</span></h1>
   <div class="rule"></div>
-  <p class="lead">替沒有程式背景的人，把想法說出來，就做出一款能玩的遊戲。</p>
+  <p class="lead one">替沒有程式背景的人，把想法說出來，就做出一款能玩的遊戲。</p>
   <p class="who">執行長　陳信安　｜　12 月 14 日 期末發表</p>
 </section>
 
